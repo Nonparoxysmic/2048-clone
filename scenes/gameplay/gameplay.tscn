@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://btprlukab7rm8"]
+[gd_scene format=3 uid="uid://btprlukab7rm8"]
 
 [ext_resource type="Script" uid="uid://1k1w0owc8bjx" path="res://scenes/gameplay/gameplay.gd" id="1_0cgb7"]
 [ext_resource type="PackedScene" uid="uid://bjhnrn4lipa27" path="res://scenes/board_sprites/board_sprites.tscn" id="1_aupdx"]
@@ -30,29 +30,29 @@ outline_color = Color(0, 0, 0, 1)
 [sub_resource type="Theme" id="Theme_071mw"]
 default_font_size = 64
 
-[node name="Gameplay" type="Node"]
+[node name="Gameplay" type="Node" unique_id=505713795]
 script = ExtResource("1_0cgb7")
 item_template = ExtResource("2_ec4vv")
 
-[node name="Background" type="Node2D" parent="."]
+[node name="Background" type="Node2D" parent="." unique_id=2005535214]
 unique_name_in_owner = true
 
-[node name="Board Sprites" parent="Background" instance=ExtResource("1_aupdx")]
+[node name="Board Sprites" parent="Background" unique_id=206580795 instance=ExtResource("1_aupdx")]
 position = Vector2(128, 128)
 
-[node name="Scoreboard Sprite" type="Sprite2D" parent="Background"]
+[node name="Scoreboard Sprite" type="Sprite2D" parent="Background" unique_id=966208681]
 position = Vector2(3200, 1280)
 texture = ExtResource("4_rmydm")
 
-[node name="Counter" parent="Background" instance=ExtResource("5_v2pq2")]
+[node name="Counter" parent="Background" unique_id=1050757354 instance=ExtResource("5_v2pq2")]
 unique_name_in_owner = true
 position = Vector2(3200, 768)
 
-[node name="Items" type="Node2D" parent="."]
+[node name="Items" type="Node2D" parent="." unique_id=2006565767]
 unique_name_in_owner = true
 position = Vector2(128, 128)
 
-[node name="GameOverLabel" type="Label" parent="."]
+[node name="GameOverLabel" type="Label" parent="." unique_id=2057202960]
 unique_name_in_owner = true
 self_modulate = Color(1, 1, 1, 0)
 offset_left = 646.0
@@ -62,73 +62,73 @@ offset_bottom = 1436.0
 text = "Game completed"
 label_settings = SubResource("LabelSettings_8xnb8")
 
-[node name="PointsUI" type="CenterContainer" parent="."]
+[node name="PointsUI" type="CenterContainer" parent="." unique_id=480148976]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PointsUI"]
+[node name="HBoxContainer" type="HBoxContainer" parent="PointsUI" unique_id=2111665089]
 layout_mode = 2
 
-[node name="HBoxContainer1" type="HBoxContainer" parent="PointsUI/HBoxContainer"]
+[node name="HBoxContainer1" type="HBoxContainer" parent="PointsUI/HBoxContainer" unique_id=779199154]
 visible = false
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer1"]
+[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer1" unique_id=722629171]
 layout_mode = 2
 texture = ExtResource("6_hmmuq")
 
-[node name="Points1Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer1"]
+[node name="Points1Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer1" unique_id=1922586389]
 unique_name_in_owner = true
 layout_mode = 2
 text = "0  "
 label_settings = SubResource("LabelSettings_eri1f")
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="PointsUI/HBoxContainer"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="PointsUI/HBoxContainer" unique_id=1059314665]
 visible = false
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer2"]
+[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer2" unique_id=1668190974]
 layout_mode = 2
 texture = ExtResource("7_nmxie")
 
-[node name="Points2Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer2"]
+[node name="Points2Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer2" unique_id=1813236198]
 unique_name_in_owner = true
 layout_mode = 2
 text = "0  "
 label_settings = SubResource("LabelSettings_eri1f")
 
-[node name="HBoxContainer3" type="HBoxContainer" parent="PointsUI/HBoxContainer"]
+[node name="HBoxContainer3" type="HBoxContainer" parent="PointsUI/HBoxContainer" unique_id=1188457189]
 visible = false
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer3"]
+[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer3" unique_id=86048057]
 layout_mode = 2
 texture = ExtResource("8_3x0k7")
 
-[node name="Points3Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer3"]
+[node name="Points3Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer3" unique_id=714459890]
 unique_name_in_owner = true
 layout_mode = 2
 text = "0  "
 label_settings = SubResource("LabelSettings_eri1f")
 
-[node name="HBoxContainer4" type="HBoxContainer" parent="PointsUI/HBoxContainer"]
+[node name="HBoxContainer4" type="HBoxContainer" parent="PointsUI/HBoxContainer" unique_id=53603319]
 visible = false
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer4"]
+[node name="TextureRect" type="TextureRect" parent="PointsUI/HBoxContainer/HBoxContainer4" unique_id=1626447594]
 layout_mode = 2
 texture = ExtResource("9_sfxl5")
 
-[node name="Points4Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer4"]
+[node name="Points4Label" type="Label" parent="PointsUI/HBoxContainer/HBoxContainer4" unique_id=1283416116]
 unique_name_in_owner = true
 layout_mode = 2
 text = "0  "
 label_settings = SubResource("LabelSettings_22pkc")
 
-[node name="Debug Menu" type="HBoxContainer" parent="."]
+[node name="Debug Menu" type="HBoxContainer" parent="." unique_id=591567419]
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -141,22 +141,22 @@ grow_vertical = 0
 theme = SubResource("Theme_071mw")
 theme_override_constants/separation = 16
 
-[node name="SetMovesButton" type="Button" parent="Debug Menu"]
+[node name="SetMovesButton" type="Button" parent="Debug Menu" unique_id=240205853]
 layout_mode = 2
 focus_mode = 0
 text = "Set Moves"
 
-[node name="SetScoreButton" type="Button" parent="Debug Menu"]
+[node name="SetScoreButton" type="Button" parent="Debug Menu" unique_id=1607673548]
 layout_mode = 2
 focus_mode = 0
 text = "Set Score"
 
-[node name="SummonButton" type="Button" parent="Debug Menu"]
+[node name="SummonButton" type="Button" parent="Debug Menu" unique_id=1245738540]
 layout_mode = 2
 focus_mode = 0
 text = "Summon Item"
 
-[node name="DebugValue" type="LineEdit" parent="Debug Menu"]
+[node name="DebugValue" type="LineEdit" parent="Debug Menu" unique_id=937801599]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
@@ -164,12 +164,12 @@ focus_mode = 1
 placeholder_text = "0"
 max_length = 9
 
-[node name="EndGameButton" type="Button" parent="Debug Menu"]
+[node name="EndGameButton" type="Button" parent="Debug Menu" unique_id=1933345218]
 layout_mode = 2
 focus_mode = 0
 text = "End Game"
 
-[node name="Exit Button" type="TextureButton" parent="."]
+[node name="Exit Button" type="TextureButton" parent="." unique_id=433324212]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -178,7 +178,7 @@ offset_bottom = 256.0
 grow_horizontal = 0
 texture_normal = ExtResource("6_bsm7k")
 
-[node name="ClaimButton" type="TextureButton" parent="."]
+[node name="ClaimButton" type="TextureButton" parent="." unique_id=1477565543]
 unique_name_in_owner = true
 self_modulate = Color(1, 1, 1, 0)
 anchors_preset = 7

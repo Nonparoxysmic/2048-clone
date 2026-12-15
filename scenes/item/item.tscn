@@ -1,18 +1,18 @@
-[gd_scene load_steps=2 format=3 uid="uid://dw1ve5kyd7seu"]
+[gd_scene format=3 uid="uid://dw1ve5kyd7seu"]
 
 [ext_resource type="Script" uid="uid://kowdolv2wb7k" path="res://scenes/item/item.gd" id="1_k7o8q"]
 
-[node name="Item" type="PathFollow2D" node_paths=PackedStringArray("sprite", "reward_sprite")]
+[node name="Item" type="PathFollow2D" unique_id=2032891128 node_paths=PackedStringArray("sprite", "reward_sprite")]
 rotates = false
 loop = false
 script = ExtResource("1_k7o8q")
 sprite = NodePath("ItemSprite")
 reward_sprite = NodePath("RewardSprite")
 
-[node name="ItemSprite" type="Sprite2D" parent="."]
+[node name="ItemSprite" type="Sprite2D" parent="." unique_id=514417668]
 self_modulate = Color(1, 1, 1, 0)
 scale = Vector2(0.5, 0.5)
 
-[node name="RewardSprite" type="Sprite2D" parent="."]
+[node name="RewardSprite" type="Sprite2D" parent="." unique_id=657449134]
 self_modulate = Color(1, 1, 1, 0)
 scale = Vector2(0.25, 0.25)

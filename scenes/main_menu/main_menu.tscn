@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://ccc747hndew3w"]
+[gd_scene format=3 uid="uid://ccc747hndew3w"]
 
 [ext_resource type="Script" uid="uid://cfsanukg4g2ob" path="res://scenes/main_menu/main_menu.gd" id="1_ciq2r"]
 [ext_resource type="PackedScene" uid="uid://cg36jyec376hf" path="res://scenes/main_menu/high_score.tscn" id="2_f5ko2"]
@@ -6,57 +6,57 @@
 [sub_resource type="Theme" id="Theme_2ht3q"]
 default_font_size = 256
 
-[node name="Main Menu" type="Control"]
+[node name="Main Menu" type="Control" unique_id=2045552618]
 layout_mode = 3
 anchors_preset = 0
 theme = SubResource("Theme_2ht3q")
 script = ExtResource("1_ciq2r")
 high_score = ExtResource("2_f5ko2")
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=494815018]
 layout_mode = 0
 offset_right = 4096.0
 offset_bottom = 2560.0
 
-[node name="MainButtons" type="VBoxContainer" parent="CenterContainer"]
+[node name="MainButtons" type="VBoxContainer" parent="CenterContainer" unique_id=1198058302]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 128
 
-[node name="SweetShopButton" type="Button" parent="CenterContainer/MainButtons"]
+[node name="SweetShopButton" type="Button" parent="CenterContainer/MainButtons" unique_id=242037089]
 custom_minimum_size = Vector2(2000, 400)
 layout_mode = 2
 focus_mode = 0
 text = "Sweet Shop"
 
-[node name="Padding" type="PanelContainer" parent="CenterContainer/MainButtons"]
+[node name="Padding" type="PanelContainer" parent="CenterContainer/MainButtons" unique_id=663502588]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(0, 128)
 layout_mode = 2
 
-[node name="ClassicButton" type="Button" parent="CenterContainer/MainButtons"]
+[node name="ClassicButton" type="Button" parent="CenterContainer/MainButtons" unique_id=1825206644]
 custom_minimum_size = Vector2(2000, 400)
 layout_mode = 2
 focus_mode = 0
 text = "2048"
 
-[node name="HighScoresButton" type="Button" parent="CenterContainer/MainButtons"]
+[node name="HighScoresButton" type="Button" parent="CenterContainer/MainButtons" unique_id=345706112]
 custom_minimum_size = Vector2(2000, 400)
 layout_mode = 2
 text = "High Scores"
 
-[node name="HighScores" type="VBoxContainer" parent="CenterContainer"]
+[node name="HighScores" type="VBoxContainer" parent="CenterContainer" unique_id=403904755]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 64
 
-[node name="HighScoreContainer" type="VBoxContainer" parent="CenterContainer/HighScores"]
+[node name="HighScoreContainer" type="VBoxContainer" parent="CenterContainer/HighScores" unique_id=868886577]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(2560, 0)
 layout_mode = 2
 
-[node name="HighScoresBackButton" type="Button" parent="CenterContainer/HighScores"]
+[node name="HighScoresBackButton" type="Button" parent="CenterContainer/HighScores" unique_id=863700121]
 custom_minimum_size = Vector2(1600, 320)
 layout_mode = 2
 size_flags_horizontal = 4
