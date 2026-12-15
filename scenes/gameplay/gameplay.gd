@@ -112,8 +112,9 @@ func on_points_scored(level: int, points: int) -> void:
 	_reward_point_labels[level].text = Common.format_number(reward_points[level]) + "  "
 	if level > _reward_point_visibility:
 		for i: int in range(_reward_point_visibility + 1, level + 1):
-			@warning_ignore("unsafe_property_access")
-			_reward_point_labels[i].get_parent().visible = true
+			var container: HBoxContainer = _reward_point_labels[i].get_parent()
+			if container:
+				container.visible = true
 		_reward_point_visibility = level
 
 

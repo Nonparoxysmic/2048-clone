@@ -99,5 +99,4 @@ static func get_reward_quantity(item_type: ItemType) -> int:
 		Common.ItemType.ULTIMATE_ICE_CREAM_4096: 
 			return 30
 		_:
-			@warning_ignore("narrowing_conversion")
-			return pow(4, item_type - 10)
+			return int(pow(4, item_type - 10))
