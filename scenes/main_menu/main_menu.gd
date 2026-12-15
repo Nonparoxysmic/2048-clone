@@ -10,11 +10,12 @@ func _ready() -> void:
 	if not high_score:
 		return
 	for i: int in 10:
-		# TODO: don't reference HighScores arrays
-		if HighScores._high_scores[i] > 0:
+		if HighScores.has_index(i):
 			var node: HighScore = high_score.instantiate()
 			high_score_container.add_child(node)
-			node.set_data(HighScores._high_score_titles[i], HighScores._high_scores[i])
+			var title: String = HighScores.get_title_by_index(i)
+			var score: int = HighScores.get_score_by_index(i)
+			node.set_data(title, score)
 
 
 func _start_game() -> void:

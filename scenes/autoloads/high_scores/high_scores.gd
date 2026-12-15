@@ -39,6 +39,21 @@ func add_score(title: String, score: int) -> void:
 	_high_score_titles.pop_back()
 	_save_high_scores()
 
+
+func get_score_by_index(index: int) -> int:
+	return _high_scores[index]
+
+
+func get_title_by_index(index: int) -> String:
+	return _high_score_titles[index]
+
+
+func has_index(index: int) -> bool:
+	if index < 0 or index >= len(_high_scores):
+		return false
+	return _high_scores[index] > 0
+
+
 func _load_high_scores() -> void:
 	if not FileAccess.file_exists(_high_score_filename):
 		return
