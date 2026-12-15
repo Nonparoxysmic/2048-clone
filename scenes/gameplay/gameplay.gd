@@ -40,6 +40,7 @@ func _ready() -> void:
 		%Points3Label,
 		%Points4Label
 	]
+	game_over_label.text = "Game completed"
 	
 	var connection_error: int = game_model.item_created.connect(on_item_created)
 	connection_error += game_model.item_moved.connect(on_item_moved)
@@ -184,7 +185,7 @@ func handle_game_end() -> void:
 	if current_game_mode == Common.GameMode.CLASSIC:
 		if HighScores.is_new_high_score(_score):
 			HighScores.add_score_with_datetime(_score)
-			# TODO: "New High Score" message
+			game_over_label.text = "New high score!"
 	elif current_game_mode == Common.GameMode.SWEET_SHOP:
 		await get_tree().create_timer(2).timeout
 		# fade out board
