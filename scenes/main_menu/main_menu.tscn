@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cfsanukg4g2ob" path="res://scenes/main_menu/main_menu.gd" id="1_ciq2r"]
 [ext_resource type="PackedScene" uid="uid://cg36jyec376hf" path="res://scenes/main_menu/high_score.tscn" id="2_f5ko2"]
+[ext_resource type="Texture2D" uid="uid://dxu55hkfu6u7u" path="res://assets/bg/isometric.png" id="3_ob46e"]
 
 [sub_resource type="Theme" id="Theme_2ht3q"]
 default_font_size = 256
@@ -12,6 +13,16 @@ anchors_preset = 0
 theme = SubResource("Theme_2ht3q")
 script = ExtResource("1_ciq2r")
 high_score = ExtResource("2_f5ko2")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=323500920]
+custom_minimum_size = Vector2(8192, 5120)
+layout_mode = 0
+offset_left = -2048.0
+offset_top = -1280.0
+offset_right = 6144.0
+offset_bottom = 3840.0
+texture = ExtResource("3_ob46e")
+stretch_mode = 1
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=494815018]
 layout_mode = 0
