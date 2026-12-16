@@ -1,3 +1,66 @@
 [gd_scene format=3 uid="uid://b28gceie6rm6h"]
 
-[node name="Title Screen" type="Node" unique_id=1422012771]
+[ext_resource type="Script" uid="uid://5vg3xvrtwqtx" path="res://scenes/title_screen/title_screen.gd" id="1_5df70"]
+[ext_resource type="Texture2D" uid="uid://dxu55hkfu6u7u" path="res://assets/bg/isometric.png" id="2_ri6bm"]
+[ext_resource type="Texture2D" uid="uid://4p677gs0mtbu" path="res://assets/icon/default.svg" id="2_vuv2h"]
+
+[node name="Title Screen" type="Control" unique_id=45053861]
+custom_minimum_size = Vector2(4096, 2560)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_5df70")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=380026792]
+custom_minimum_size = Vector2(8192, 5120)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4096.0
+offset_top = -2560.0
+offset_right = 4096.0
+offset_bottom = 2560.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ri6bm")
+stretch_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2046865661]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1612162360]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 512
+text = "2048 Clone"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=652365972]
+layout_mode = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/HBoxContainer" unique_id=2026190253]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_vuv2h")
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=790431887]
+layout_mode = 2
+theme_override_font_sizes/font_size = 96
+text = "    Made with Godot"
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=1981928300]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 128
+text = "
+Press any key to continue"
