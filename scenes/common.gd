@@ -24,12 +24,12 @@ enum ItemType {
 	CAKE_DECORATED_128,
 	PACKAGE_256,
 	ICE_CREAM_CONE_512,
-	SUNDAE_1024,
-	BANANA_SPLIT_2048,
-	ULTIMATE_ICE_CREAM_4096,
+	CRYOGENIC_ICE_CREAM_1024,
+	SUNDAE_2048,
+	BANANA_SPLIT_4096,
 	WRAPPED_CANDY_8192,
-	LOLLIPOP_16_384,
-	CANDY_CANE_32_768,
+	CANDY_CANE_16_384,
+	LOLLIPOP_32_768,
 	PB_CUP_65_536,
 	MAXIMUM_131_072,
 }
@@ -92,11 +92,11 @@ static func get_reward_quantity(item_type: ItemType) -> int:
 			return 40
 		Common.ItemType.ICE_CREAM_CONE_512:
 			return 1
-		Common.ItemType.SUNDAE_1024:
+		Common.ItemType.CRYOGENIC_ICE_CREAM_1024:
 			return 4
-		Common.ItemType.BANANA_SPLIT_2048:
+		Common.ItemType.SUNDAE_2048:
 			return 10
-		Common.ItemType.ULTIMATE_ICE_CREAM_4096: 
+		Common.ItemType.BANANA_SPLIT_4096: 
 			return 30
 		_:
 			return int(pow(4, item_type - 10))

@@ -17,15 +17,14 @@ func _ready() -> void:
 		load("res://assets/sprites/placeholder/cake3.png") as Texture2D,
 		load("res://assets/sprites/placeholder/package.png") as Texture2D,
 		load("res://assets/sprites/placeholder/ice_cream.png") as Texture2D,
+		load("res://assets/sprites/placeholder/beaded_ice_cream.png") as Texture2D,
 		load("res://assets/sprites/placeholder/sundae.png") as Texture2D,
 		load("res://assets/sprites/placeholder/banana_split.png") as Texture2D,
-		# TODO: add missing textures
-		load("res://assets/sprites/missing_item_texture.png") as Texture2D,
-		load("res://assets/sprites/missing_item_texture.png") as Texture2D,
-		load("res://assets/sprites/missing_item_texture.png") as Texture2D,
-		load("res://assets/sprites/missing_item_texture.png") as Texture2D,
-		load("res://assets/sprites/missing_item_texture.png") as Texture2D,
-		load("res://assets/sprites/missing_item_texture.png") as Texture2D,
+		load("res://assets/sprites/placeholder/wrapped_candy.png") as Texture2D,
+		load("res://assets/sprites/placeholder/candy_cane.png") as Texture2D,
+		load("res://assets/sprites/placeholder/lollipop.png") as Texture2D,
+		load("res://assets/sprites/placeholder/peanut_butter_cup.png") as Texture2D,
+		load("res://assets/sprites/placeholder/sucrose.png") as Texture2D,
 	]
 	for texture: Texture2D in _item_textures:
 		if not texture:
@@ -78,17 +77,17 @@ func get_item_texture(type: Common.ItemType) -> Texture2D:
 			return _item_textures[8]
 		Common.ItemType.ICE_CREAM_CONE_512:
 			return _item_textures[9]
-		Common.ItemType.SUNDAE_1024:
+		Common.ItemType.CRYOGENIC_ICE_CREAM_1024:
 			return _item_textures[10]
-		Common.ItemType.BANANA_SPLIT_2048:
+		Common.ItemType.SUNDAE_2048:
 			return _item_textures[11]
-		Common.ItemType.ULTIMATE_ICE_CREAM_4096:
+		Common.ItemType.BANANA_SPLIT_4096:
 			return _item_textures[12]
 		Common.ItemType.WRAPPED_CANDY_8192:
 			return _item_textures[13]
-		Common.ItemType.LOLLIPOP_16_384:
+		Common.ItemType.CANDY_CANE_16_384:
 			return _item_textures[14]
-		Common.ItemType.CANDY_CANE_32_768:
+		Common.ItemType.LOLLIPOP_32_768:
 			return _item_textures[15]
 		Common.ItemType.PB_CUP_65_536:
 			return _item_textures[16]
@@ -120,17 +119,17 @@ func get_reward_texture(type: Common.ItemType) -> Texture2D:
 			return _reward_textures[8]
 		Common.ItemType.ICE_CREAM_CONE_512:
 			return _reward_textures[9]
-		Common.ItemType.SUNDAE_1024:
+		Common.ItemType.CRYOGENIC_ICE_CREAM_1024:
 			return _reward_textures[10]
-		Common.ItemType.BANANA_SPLIT_2048:
+		Common.ItemType.SUNDAE_2048:
 			return _reward_textures[11]
-		Common.ItemType.ULTIMATE_ICE_CREAM_4096:
+		Common.ItemType.BANANA_SPLIT_4096:
 			return _reward_textures[12]
 		Common.ItemType.WRAPPED_CANDY_8192:
 			return _reward_textures[13]
-		Common.ItemType.LOLLIPOP_16_384:
+		Common.ItemType.CANDY_CANE_16_384:
 			return _reward_textures[14]
-		Common.ItemType.CANDY_CANE_32_768:
+		Common.ItemType.LOLLIPOP_32_768:
 			return _reward_textures[15]
 		_:
 			return _reward_textures[16]
